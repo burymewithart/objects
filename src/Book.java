@@ -8,7 +8,6 @@ public class Book {
         this.author = author;
         this.publicationYear = publicationYear;
     }
-
     public String getTitle() {
         return title;
     }
