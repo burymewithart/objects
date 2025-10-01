@@ -17,6 +17,7 @@ public class Main {
 
         book1.setPublicationYear(1869);
 
+
         System.out.println("\nПосле изменения года публикации:");
         System.out.println("Книга 1: " + book1.getTitle() +
                 ", Автор: " + book1.getAuthor().getFirstName() + " " + book1.getAuthor().getLastName() +
